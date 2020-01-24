@@ -12,18 +12,18 @@ Der eingegebene Text wird angezeigt. Je nach Modus können unterschiedliche Zeic
 Darstellung der unterschiedlichen Eingabemodi:
 
 ## Modus Kleinbuchstaben
-![Datum Tastatur](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdAlphaLC_small.jpg) 
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdAlphaLC_small.jpg) 
 
 ## Modus Großbuchstaben
-![Datum Tastatur](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdAlphaUC_small.jpg) 
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdAlphaUC_small.jpg) 
 
 ## Modus Ziffern
-![Datum Tastatur](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdAlphaNum_small.jpg) 
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdAlphaNum_small.jpg) 
 
 ## Modus Sonderzeichen
-![Datum Tastatur](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdAlphaSPEC_small.jpg) 
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdAlphaSPEC_small.jpg) 
 
 # Passwort Eingabe
 Diese Tastatur funktioniert gleich wie die Text Eingabe. Die eingegebenen Zeichen werden als Sterne dargestellt.
 
-![Datum Tastatur](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdPassword_small.jpg) 
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/kbdPassword_small.jpg) 
