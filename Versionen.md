@@ -2,14 +2,14 @@
 
 Version|Erscheinung|Kurzinformation|Von Version
 -|-|-|-
-SYS202002|30.01.2020|Erste ausgelieferte Version|SYS202001
-SYS202001|28.12.2019|Initiale Version - wurde nicht ausgeliefert|\-\-\-
+SYS202002|28.01.2020|Erste ausgelieferte Version|SYS202001
+SYS202001|23.12.2019|Initiale Version - wurde nicht ausgeliefert|\-\-\-
 
 # Versionen Dokumentation
 
 Version|Erscheinung|Änderungen
 -|-|-
-1.0 |22.01.2020|Erste publizierte Version
+1.0 |25.01.2020|Erste publizierte Version
 
 ---
 
