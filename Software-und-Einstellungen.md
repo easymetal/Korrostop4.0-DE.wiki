@@ -16,8 +16,8 @@ Via `K5 - Touch Bildschirm` oder `K7 - Drehgeber` können sie zwischen den einze
 * 1 - Vorheriger Bildschirm
 * 2 - **Gerätename** (Initial basiert dieser auf der Seriennummer, kann jederzeit geändert werden)
 * 3 - Nächster Bildschirm
-* 4 - **Ausgangsleitwerts** in µSiemens/cm
-* 5 - **Eingangsleitwerts** in µSiemens/cm
+* 4 - **Ausgangsleitwert** in µSiemens/cm
+* 5 - **Eingangsleitwert** in µSiemens/cm
 * 6 - **Produzierte Wasserqualität** des **E.KO IONISER** in Prozent
 * 7 - **Wassertemperatur** im **E.KO IONISER** (bei 1501 die ausgehende, bei 1502 und 1503 die eingehende Wassertemperatur)
 * 8 - **Wasserdurchfluss** in L/min. Werte werden nur bei fließendem Wasser korrekt angezeigt!
@@ -33,18 +33,17 @@ Alternativ können Sie die Messwerte textuell darstellen:
 * 1 - Vorheriger Bildschirm
 * 2 - **Gerätename** (Initial basiert dieser auf der Seriennummer, kann jederzeit geändert werden)
 * 3 - Nächster Bildschirm
-* 4 - **Ausgangsleitwerts** in µSiemens/cm
-* 5 - **Eingangsleitwerts** in µSiemens/cm
+* 4 - **Ausgangsleitwert** in µSiemens/cm
+* 5 - **Eingangsleitwert** in µSiemens/cm
 * 6 - **Produzierte Wasserqualität** des **E.KO IONISER** in Prozent
 * 7 - **Wassertemperatur** im **E.KO IONISER** (bei 1501 die ausgehende, bei 1502 und 1503 die eingehende Wassertemperatur)
 * 8 - **Wasserdurchfluss** in L/min. Werte werden nur bei fließendem Wasser korrekt angezeigt!
 * 9 - Gesamt durch den **E.KO IONISER** geflossenes Wasser
 * 10 - Aktuelles Datum / aktuelle Uhrzeit
-* 11 - **Minimale und Maximale Werte** des Ausgangsleitwerts. Datum und Uhrzeit der min./mx. Messwerte.
+* 11 - **Minimale und Maximale Werte** des Ausgangsleitwertes. Datum und Uhrzeit der min./max. Messwerte.
 
 ## Historie
-Darstellung dom zeitlichen Verlauf von Leitwert (Eingang und Ausgang) und
-Temperatur des Wassers.
+Zeitlicher Verlauf von Leitwert (Eingang/Ausgang) und Temperatur des Wassers.
 
 ![Datenanzeige zeitlicher Verlauf](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgHistorie_small.jpg)
 * 1 - Vorheriger Bildschirm
@@ -82,7 +81,7 @@ Die einfache Integration in ihr Unternehmensnetzwerk, umfangreiche Einstellmögl
 
 Die Software wird regelmäßig angepasst und erweitert. Updates können über das Internet oder eine SD - Karte bezogen werden. Wie erfahren Sie von einem neuen Update? 
 * Sie können dies über **Korrostop** selbst prüfen. 
-* Wenn neue Versionen existieren, weist ein Aufkleber beim Tausch eines **E.KO IONISER** darauf hin. 
+* Ein Aufkleber beim Tausch eines **E.KO IONISER** weist auf ein neues Update hin. 
 * Auf der _**easymetal**_ Webseite unter https://www.easymetal.com/ und auf GitHub https://github.com/easymetal/Korrostop4.0-DE/.
 * Selbstverständlich ist ihr **Händler** über neue Updates informiert.
 
