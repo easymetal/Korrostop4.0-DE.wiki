@@ -18,3 +18,12 @@ Erste ausgelieferte Version. Siehe auch [Alle Features](Alle-Features).
 **Dauer**: Wenige Minuten je nach Geschwindigkeit der Internetverbindung.
 
 [zurück](#alle-versionen)
+
+---
+
+## Details zu SYS412001
+Vorabversion für Dokus. Diese Version wurde nicht ausgeliefert.
+
+[zurück](#alle-versionen)
+
+---
