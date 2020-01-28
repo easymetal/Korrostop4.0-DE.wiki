@@ -15,7 +15,7 @@ Version|Erscheinung|Änderungen
 
 ## Details zu SYS412002
 Erste ausgelieferte Version. Siehe auch [Alle Features](Alle-Features).     
-**Dauer**: Wenige Minuten je nach Geschwindigkeit der Internetverbindung.
+**Dauer**: Meist weniger als 3 Minuten - je nach Geschwindigkeit der Internetverbindung.
 
 [zurück](#alle-versionen)
 
