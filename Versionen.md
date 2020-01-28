@@ -2,8 +2,8 @@
 
 Version|Erscheinung|Kurzinformation|Von Version
 -|-|-|-
-SYS202002|28.01.2020|Erste ausgelieferte Version|SYS202001
-SYS202001|23.12.2019|Initiale Version - wurde nicht ausgeliefert|\-\-\-
+SYS412002|28.01.2020|Erste ausgelieferte Version|SYS202001
+SYS412001|23.12.2019|Initiale Version - wurde nicht ausgeliefert|\-\-\-
 
 # Versionen Dokumentation
 
@@ -13,7 +13,7 @@ Version|Erscheinung|Änderungen
 
 ---
 
-## Details zu SYS202002
+## Details zu SYS412002
 Erste ausgelieferte Version. Siehe auch [Alle Features](Alle-Features).     
 **Dauer**: Wenige Minuten je nach Geschwindigkeit der Internetverbindung.
 
