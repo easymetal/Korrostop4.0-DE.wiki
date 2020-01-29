@@ -7,4 +7,4 @@ Durch klicken oder drücken des Drehgebers wird die Auswahl bestätigt.  Zeichen
 * Die Taste „OK“ kehrt zum Ausgangsbildschirm zurück und übernimmt die Textänderungen. Im Fehlerfall wird ein Text unter der Tastatur angezeigt
 * Die Zahl rechts neben dem eingegebenen Text zeigt an, wie viele Zeichen noch eingegeben werden können. 
 
-Es gibt eine [vollständige Tastatur Alphanumerisch / Passwort](Text-Eingabe) und eine vereinfachte für die [ziffern orientierte Eingabe Nummerisch / Datum / Zeit](Nummerische-Eingabe). 
+Es gibt eine [vollständige Tastatur Alphanumerisch / Passwort](ANHANG-Text-Eingabe) und eine vereinfachte für die [ziffern orientierte Eingabe Nummerisch / Datum / Zeit](ANHANG-Nummerische-Eingabe). 
