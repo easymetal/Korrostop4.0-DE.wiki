@@ -15,7 +15,7 @@ Die Kombination von _**E.KO IONISER**_ mit _**Korrostop4.0**_ ist mit allen EDM-
 * [Handbuch von _**Korrostop4.0**_](Handbuch)
 * [Anhang zu Handbuch von _**Korrostop4.0**_](ANHANG)
 
-**Für besonders eilige Leser empfehlen wir, sich über folgende Kapitel einen schnellen Überblick zu verschaffen**
+**Besonders eiligen Lesern empfehlen wir, sich über folgende Kapitel einen schnellen Überblick zu verschaffen**
 * [Features von _**Korrostop4.0**_](Alle-Features) Informieren Sie sich hier, was _**Korrostop4.0**_ alles bietet
 * [Updates](Handbuch-Konfiguration-Update) Stellen Sie sicher, dass Ihr _**Korrostop4.0**_ immer am neuesten Stand ist!
 * [Versionen](Versionen) Neue Versionen und die damit verbundenen Änderungen finden Sie hier
