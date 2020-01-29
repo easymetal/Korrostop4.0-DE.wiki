@@ -1,4 +1,4 @@
-Das Handbuch stellt den Hauptteil der Dokumentation der Software dar. Speziell die Kapitel ab "Config" brauchen Sie nur dann lesen, wenn sie erweiterte Features benutzen, oder Einstellungen anpassen wollen.
+Das Handbuch stellt den Hauptteil der Dokumentation der Software dar. Speziell die Kapitel ab "Config" brauchen Sie nur zu lesen, wenn sie erweiterte Features benutzen oder Einstellungen anpassen wollen.
 
 1. [Intro](Handbuch-Intro)
 1. [Dateneingabe](Handbuch-Dateneingabe)
@@ -33,4 +33,4 @@ Das Handbuch stellt den Hauptteil der Dokumentation der Software dar. Speziell d
 1. [Netzwerkanbindung](Handbuch-Netzwerkanbindung)
 
 
-im [ANHANG](ANHANG) finden Sie alle Informationen, die sehr spezielle Themen behandeln. Vor allem sehr IT-lastige Themen wurden vom Handbuch in die Anhänge verlagert.
+Im [ANHANG](ANHANG) finden Sie Informationen zu sehr speziellen Themen. Vor allem sehr IT-lastige Themen finden Sie im Anhang.
