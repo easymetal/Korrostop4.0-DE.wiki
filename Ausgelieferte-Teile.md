@@ -25,7 +25,7 @@ Im Standardlieferumfang sind 2 Koffer enthalten: _**Korrostop4.0** Measuring Kit
 * `C11 – Flachdichtung 1“ weiß` 4 Stk. 2 Montage, 2 Reserve
 
 
-### Korrostop4.0 ist folgendermaßen aufgebaut:
+### Aufbau von Korrostop4.0:
 ![Korrostop4.0](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Korrostop4-Bezeichnungen_small.jpg)
 * `K1 - Anschlussstutzen Wasser 1`
 * `K2 - Anschlussstutzen Wasser 2`
