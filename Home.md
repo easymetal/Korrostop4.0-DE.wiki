@@ -23,7 +23,7 @@ Die Kombination von _**E.KO IONISER**_ mit _**Korrostop4.0**_ ist mit allen EDM-
 Für andere Sprachen siehe auch die [entsprechenden Repositories](https://github.com/easymetal?tab=repositories)
 
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-head1.jpg)
+![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/K4-head1.jpg)
 
 > Bild: _**Korrostop4.0**_ am _**E.KO IONISER 1501**_ 
 
