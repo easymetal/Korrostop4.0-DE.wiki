@@ -3,15 +3,15 @@ Im Standardlieferumfang sind 2 Koffer enthalten: _**Korrostop4.0** Measuring Kit
 ![Standardlieferumfang](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_plus_Koffer_small.jpg)
 
 ### Korrostop4.0 Measuring Kit enthält: 
-![Korrostop4.0 Measuring Kit](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Korrostop4-Measuring-Kit_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Korrostop4-Measuring-Kit_small.jpg)
 * `M1 - Messgerät Korrostop4.0`
 * `M2 - Steckernetzteil` 
 * `M3 - USB Stick` Dokumentation und Hinweise
 
-![Standardlieferumfang](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Connect-Kofferset_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Connect-Kofferset_small.jpg)
 
 ### Connect4 Connection Kit enthält: 
-![Korrostop4 Measuring Kit](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Connect-Komponenten_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Connect-Komponenten_small.jpg)
 * `C1 - LT Kupplung ½“ AG schwarz`
 * `C2 – LT Stecker ½“ AG schwarz`
 * `C3 – LT Kupplung ½“ grau zum Spülen` Siehe E.KO IONISER Manual
@@ -26,7 +26,7 @@ Im Standardlieferumfang sind 2 Koffer enthalten: _**Korrostop4.0** Measuring Kit
 
 
 ### Aufbau von Korrostop4.0:
-![Korrostop4.0](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Korrostop4-Bezeichnungen_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Korrostop4-Bezeichnungen_small.jpg)
 * `K1 - Anschlussstutzen Wasser 1`
 * `K2 - Anschlussstutzen Wasser 2`
 * `K3 - 1/2" Anschluss 1 inklusive Dichtring` (Dichtring Werksseitig bereits montiert)
