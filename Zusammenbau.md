@@ -17,12 +17,12 @@ Die ersten Schritte sind für **E.KO IONISER 1501 / 1502 / 1503** gleich:
 
 Für **E.KO IONISER 1501**:
 
-![Zusammenbau](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Explosionszeichnung_1501_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Explosionszeichnung_1501_small.jpg)
 
 * Schrauben Sie `C2 – LT Stecker ½“ AG schwarz` in `K3 - 1/2" Anschluss 1`. Bitte kontrollieren Sie den Sitz des Dichtringes in `K3 - 1/2" Anschluss 1`
 * Schrauben Sie `C1 - LT Kupplung ½“ AG schwarz` in `K4 - 1/2" Anschluss 2` Bitte kontrollieren Sie den Sitz des Dichtringes in `K4 - 1/2" Anschluss 2`
 
-![Zusammenbau](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/1501-Anschluss_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/1501-Anschluss_small.jpg)
 
 * Stecken Sie den Schlauch mit Stufentülle, der das unaufbereitete Wasser zuführt, an `K1 - Anschlussstutzen Wasser 1` und Schrauben Sie ihn mit der `C8 – Überwurfmutter für Stufentülle` fest
 * Stecken Sie den Schlauch mit Stufentülle, der das bereits aufbereitete Wasser an die Maschine bringt, an `K2 - Anschlussstutzen Wasser 2` und Schrauben diesen mit `C8 – Überwurfmutter für Stufentülle` fest
@@ -34,7 +34,7 @@ Für **E.KO IONISER 1502 / 1503**: (hier werden gegenüber 1501 die beiden **Ans
 * Schrauben Sie `C1 - LT Kupplung ½“ AG schwarz` in `K3 - 1/2" Anschluss 1` Bitte kontrollieren Sie den Sitz des Dichtringes in `K3 - 1/2" Anschluss 1`
 * Schrauben Sie `C2 – LT Stecker ½“ AG schwarz` in `K4 - 1/2" Anschluss 2` Bitte kontrollieren Sie den Sitz des Dichtringes in `K4 - 1/2" Anschluss 2`
 
-![Zusammenbau](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/1502-Anschluss_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/1502-Anschluss_small.jpg)
 
 * Stecken Sie den Schlauch mit Stufentülle, der das bereits aufbereitete Wasser an die Maschine bringt, an `K1 - Anschlussstutzen Wasser 1` und Schrauben diesen mit `C8 – Überwurfmutter für Stufentülle` fest
 * Stecken Sie den Schlauch mit Stufentülle, der das unaufbereitete Wasser zuführt, an `K2 - Anschlussstutzen Wasser 2` und Schrauben diesen mit `C8 – Überwurfmutter für Stufentülle` fest
@@ -49,7 +49,7 @@ Die weiteren Schritte sind für **E.KO IONISER 1501 / 1502 / 1503** gleich:
 
 Um **Korrostop4.0** vom **E.KO IONISER** zu lösen, drücken Sie die beiden **EASY-Schnellkupplungen** und ziehen Sie gleichzeitig `M1 - Meesgerät Korrostop4.0` vom **E.KO IONISER** weg. Entfernen Sie niemals die beiden `C7 – Stufentülle 3-stufig 1“ x 25/20/13` bevor die EASY-Schnellkupplungen geöffnet wurden und das `M1 - Meesgerät Korrostop4.0` abgenommen wurde. (Wasseraustritt da Durchfluss)
 
-![Entfernen von Korrostop4.0](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_Entfernen_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_Entfernen_small.jpg)
 
 # Hinweise:
 * Das `M1 - Messgerät Korrostop4.0` ist für den Betrieb in Verbindung mit einem _**E.KO IONISER**_ konzipiert. Sollten Sie das `M1 - Messgerät Korrostop4.0` in Verbindung mit anderen Wasseraufbereitungssystemen betreiben, fallen zusätzliche Kosten an. Details entnehmen Sie bitte der mitgelieferten **Garantie- und Vertriebsvereinbarung**. Sollte die Vereinbarung nicht vorliegen, **müssen** Sie eine Kopie der Vereinbarung bei Ihrem Händler anfordern.
