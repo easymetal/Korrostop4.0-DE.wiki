@@ -52,8 +52,8 @@ Um **Korrostop4.0** vom **E.KO IONISER** zu lösen, drücken Sie die beiden **EA
 ![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_Entfernen_small.jpg)
 
 # Hinweise:
-* Das `M1 - Messgerät Korrostop4.0` ist für den Betrieb in Verbindung mit einem _**E.KO IONISER**_ konzipiert. Sollten Sie das `M1 - Messgerät Korrostop4.0` in Verbindung mit anderen Wasseraufbereitungssystemen betreiben, fallen zusätzliche Kosten an. Details entnehmen Sie bitte der mitgelieferten **Garantie- und Vertriebsvereinbarung**. Sollte die Vereinbarung nicht vorliegen, **müssen** Sie eine Kopie der Vereinbarung bei Ihrem Händler anfordern.
-* Betreiben Sie `M1 - Messgerät Korrostop4.0` in Verbindung mit anderen Wasseraufbereitungssystemen als _**E.KO IONISER**_, verfällt die Gewährleistung.
+* Das `M1 - Messgerät Korrostop4.0` ist ausschließlich für den Betrieb in Verbindung mit einem _**E.KO IONISER**_ konzipiert. Der Betrieb von `M1 - Messgerät Korrostop4.0` an anderen Deionisiersystemen ist nicht gestattet. Sollte `M1 - Messgerät Korrostop4.0` in Verbindung mit Fremdprodukten (Deionisiersysteme) widerrechtlich betrieben werden, fallen Lizenzgebühren als nachträglich zu verrechnende Kosten an, die nur in Verbindung mit dem E.KO IONISER 1501/1502/1503 abgedeckt sind.  
+* Betreiben Sie das `M1 - Messgerät Korrostop4.0` in Verbindung mit Fremdprodukten (Deionisiersysteme), verfällt die Gewährleistung. 
 * Beachten Sie alle Vorschriften und firmeninternen Regeln beim Umgang mit Wasser und Strom!
 * Wasser Anschlüsse müssen immer von Professionisten durchgeführt werden. 
 * Strom Anschlüsse müssen immer von Professionisten durchgeführt werden. 
