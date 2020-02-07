@@ -63,4 +63,4 @@ Nicht immer werden Spezifikationen von Herstellern vollständig einhalten. Wir h
 * Diverse Karten von Kingston: Keine Probleme festgestellt.
 * Diverse Karten von Transcend microSDHC Class 10: Keine Probleme festgestellt.
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/sdcards.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/SD-Karten_small.jpg)
