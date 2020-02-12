@@ -3,7 +3,7 @@ Sobald _**Korrostop4.0**_ am Strom hängt, startet das Programm und der **Bootbi
 Die angezeigten Versionsnummern sind nur für Supportfälle relevant (können später vom **About** Bildschirm auch abgelesen werden). Es wird automatisch zur Datenanzeige gewechselt. _Benutzerinterkationen sind hier nicht vorgesehen_.
 
 
-![Anzeige Starten](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/PgBoot_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/PgBoot_small.jpg)
 * 1 - Bildschirmversion
 * 2 - Programmversion
 * 3 - Bootinformation
