@@ -44,7 +44,7 @@ Es gibt 2 Möglichkeiten:
 
 ## Ausgangssituation
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate0_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate0_small.jpg)
 * 1 - Vorheriger Bildschirm
 * 2 - Einstellung für einen firmenspezifischen Update Server und WEB Pfad. (Nur nach Abstimmung und Bereitstellung ihrer hausinternen IT)
 * 3 - Speichern der obigen Einstellungen
@@ -55,7 +55,7 @@ Es gibt 2 Möglichkeiten:
 
 Nach anwählen auf `5 - Such nach Updates auf SD Karte und Internet starten.` erscheint folgendes:
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate1_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate1_small.jpg)
 * 1 - Vorheriger Bildschirm
 * 2 - Kein Update auf SD Karte
 * 3 - Version SYS202002 im Internet zum Download bereit
@@ -64,20 +64,20 @@ Nach anwählen auf `5 - Such nach Updates auf SD Karte und Internet starten.` er
 Nach `4 - Starte Download
 ` erscheint Folgendes - Warten Sie bitte bis der Download abgeschlossen ist.
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdateA_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdateA_small.jpg)
 
 ## Download der Daten abgeschlossen
 
 Jetzt ist das System bereit zur Installation:
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate2_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate2_small.jpg)
 * 1 - Update auf SD Karte ist SYS202002
 * 2 - Update im Internet ist SYS202002
 * 3 - Installation starten
 
 Nach `3 - Installation starten` erscheint folgendes Bild (ähnlich dem Bootbildschirm, jedoch andere Informationen):
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate3_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate3_small.jpg)
 
 Im Anschluss folgt der reguläre Bootbildschirm. 
 ### Die Installation ist jetzt abgeschlossen!
@@ -86,7 +86,7 @@ Im Anschluss folgt der reguläre Bootbildschirm.
 
 Und so sieht ein Bildschirm aus, wenn Kein Update auf der SD Karte vorhanden ist, und keine Internetverbindung existiert:
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate_small.jpg)
 * 1 - Information, dass kein SD Karten Update vorhanden ist
 * 2 - Information, dass kein Updateserver erreichbar ist 
 * 3 - weitere Informationen ...
