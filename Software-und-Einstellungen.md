@@ -9,10 +9,10 @@ Korrostop4.0 bietet umfangreiche Möglichkeiten und Features. Hier werden nur di
 
 # Navigation und die wichtigsten Bildschirme
 Sobald Korrostop4.0 am Strom hängt startet das Programm und der Bootbildschirm wird angezeigt. Beim Starten (auch booten genannt) werden Hard- und Softwarekomponenten getestet und wechseln danach sofort zur Messdatenanzeige.
-Via `K5 - Touch Bildschirm` oder `K7 - Drehgeber` können sie zwischen den einzelnen Bildschirmen umschalten. Drücken Sie auf die Pfeile ![Links](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/left.jpg) oder ![Rechts](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/right.jpg) am Bildschirm oder drehen Sie am Drehgeber.
+Via `K5 - Touch Bildschirm` oder `K7 - Drehgeber` können sie zwischen den einzelnen Bildschirmen umschalten. Drücken Sie auf die Pfeile ![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/left.jpg) oder ![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/right.jpg) am Bildschirm oder drehen Sie am Drehgeber.
 
 ## Analoge Messwertdarstellung
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pdAnalog_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pdAnalog_small.jpg)
 * 1 - Vorheriger Bildschirm
 * 2 - **Gerätename** (Initial basiert dieser auf der Seriennummer, kann jederzeit geändert werden)
 * 3 - Nächster Bildschirm
@@ -29,7 +29,7 @@ Hier haben Sie alle wichtigen Messwerte übersichtlich dargestellt. Durch die Fa
 
 Alternativ können Sie die Messwerte textuell darstellen:
 
-![Datenanzeige Digital](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgDigital_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgDigital_small.jpg)
 * 1 - Vorheriger Bildschirm
 * 2 - **Gerätename** (Initial basiert dieser auf der Seriennummer, kann jederzeit geändert werden)
 * 3 - Nächster Bildschirm
@@ -45,7 +45,7 @@ Alternativ können Sie die Messwerte textuell darstellen:
 ## Historie
 Zeitlicher Verlauf von Leitwert (Eingang/Ausgang) und Temperatur des Wassers.
 
-![Datenanzeige zeitlicher Verlauf](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgHistorie_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgHistorie_small.jpg)
 * 1 - Vorheriger Bildschirm
 * 2 - **Gerätename** (Initial basiert dieser auf der Seriennummer, kann jedoch jederzeit geändert werden)
 * 3 - Nächster Bildschirm
@@ -59,7 +59,7 @@ Zeitlicher Verlauf von Leitwert (Eingang/Ausgang) und Temperatur des Wassers.
 ## About
 Überblick über die wichtigsten Fakten und Einstellungen. 
 
-![Datenanzeige zeitlicher Verlauf](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgAbout_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgAbout_small.jpg)
 
 * 1 - Vorheriger Bildschirm
 * 2 - **Gerätename** (Initial basiert dieser auf der Seriennummer, kann jedoch jederzeit geändert werden)
