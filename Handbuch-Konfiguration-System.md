@@ -1,6 +1,6 @@
 Einstellungen der Systemeigenschaften.
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgSystem_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgSystem_small.jpg)
 
 * 1 - Vorheriger Bildschirm
 * 2 - Der Name dieses Geräts: Details dazu siehe unten
