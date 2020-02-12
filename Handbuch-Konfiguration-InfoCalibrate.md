@@ -1,6 +1,6 @@
 Dieser Bildschirm ist vor allem zur Verifizierung durch Supportpersonal entwickelt.
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgCalibrate_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgCalibrate_small.jpg)
 
 * 1 - Vorheriger Bildschirm
 * 2 - Messdaten zu Leitwert Sensor 1
