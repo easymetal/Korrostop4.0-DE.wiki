@@ -4,7 +4,7 @@ _**Korrostop4.0**_ stellt die Messwerte farblich dar. Die Schwellwerte für die 
 
 > Wenn ein Messwert nicht alle 5 Farben durchlaufen soll, kann man Schwellwerte verwenden, die nie erreicht werden können (wie z.B. Negative Leitwerte). Die Werte müssen von Links nach Rechts immer Größer oder gleich dem vorherigen Wert sein.
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgAlarm_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgAlarm_small.jpg)
 
 * 1 - Vorheriger Bildschirm
 * 2 - Rot bis: Siehe Hinweis oben
