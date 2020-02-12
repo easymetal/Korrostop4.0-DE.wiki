@@ -1,6 +1,6 @@
 Diverse Systeminterne Informationen. Dieser Bildschirm dient zur Verifizierung des Systems und zur Fehlersuche durch das Supportpersonal. 
 
-![Datenanzeige Analog](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgInternals_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgInternals_small.jpg)
 * 1 - Vorheriger Bildschirm
 * 2 - Umschaltung zwischen den verschiedenen Informationen
 * 3 - Nummerierte Liste der Informationen
