@@ -1,6 +1,6 @@
 In der Konfiguration kann eine Vielzahl an Parametern verändert werden. Beim Verlassen eines Bereiches wird ein Neustart des Systems abgefragt. Geänderte Einstellungen werden erst nach einem Neustart des Systems aktiv.
 
-![Einstellungen](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgConfig_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgConfig_small.jpg)
 * 1 - Vorheriger Bildschirm
 * 2 - **Gerätename** (Initial basiert dieser auf der Seriennummer, kann jedoch jederzeit geändert werden)
 * 3 - Nächster Bildschirm 
