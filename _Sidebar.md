@@ -37,12 +37,12 @@
 1. [Restserver](Handbuch-Restserver) _(in Arbeit)_
 1. [Rechtesystem](Handbuch-Rechtesystem) _(in Arbeit)_
 1. [Konsole](Handbuch-Konsole) _(in Arbeit)_
-1. [PLC Ansteuerung](Handbuch-PLCAnsteuerung) _(in Arbeit)_
+1. [PLC Ansteuerung](Handbuch-PLC-Ansteuerung) _(in Arbeit)_
 1. [Prozessautomatisierung](Handbuch-Prozessautomatisierung) _(in Arbeit)_
 1. [Netzwerkanbindung](Handbuch-Netzwerkanbindung) _(in Arbeit)_
 
 #### [ANHANG](ANHANG)
-1. [virtuelle Tastaturen](ANHANG-Tastaturen)
+1. [Virtuelle Tastaturen](ANHANG-Tastaturen)
     1. [Nummerische Eingabe](ANHANG-Nummerische-Eingabe)
     1. [Text Eingabe](ANHANG-Text-Eingabe)
 1. [SD-Karten](ANHANG-SD-Cards)
