@@ -40,9 +40,9 @@ Für **E.KO IONISER 1502 / 1503**: (hier werden gegenüber 1501 die beiden **Ans
 * Stecken Sie den Schlauch mit Stufentülle, der das unaufbereitete Wasser zuführt, an `K2 - Anschlussstutzen Wasser 2` und Schrauben diesen mit `C8 – Überwurfmutter für Stufentülle` fest
 
 Die weiteren Schritte sind für **E.KO IONISER 1501 / 1502 / 1503** gleich:
-* Nehmen Sie das `M1 - Messgerät Korrostop4.0` am `K3 - Griff` und stecken Sie es auf den **E.KO IONISER** bis Sie das Einrasten der Steckverbindungen spüren bzw. hören.
+* Nehmen Sie das `M1 - Messgerät Korrostop4.0` am `K6 - Griff` und stecken Sie es auf den **E.KO IONISER** bis Sie das Einrasten der Steckverbindungen spüren bzw. hören.
 * Wollen Sie `M1 - Meesgerät Korrostop4.0` über LAN erreichen, stecken Sie den Stecker ihres Netzwerkabels in `K9.3 - Netzwerkstecker`. Für den Anschluss an ihr lokales Netzwerk stimmen Sie sich bitte mit Ihrem firmeninternen IT Experten ab. Für die Kabelführung entfernen Sie mit einer Spitzzange die Sollbruchstellen der vorgefertigten Kabeldurchführungen an der  `K9 - Abdeckung für Erweiterungsstecker`
-* Stecken Sie den Stecker vom `M2 - Steckernetzteil` in die Buchse `K6 - Stromanschluss`  und dann das `M2 - Steckernetzteil` in die Steckdose. Kurz danach wird der Bildschirm aktiv. 
+* Stecken Sie den Stecker vom `M2 - Steckernetzteil` in die Buchse `K8 - Stromanschluss`  und dann das `M2 - Steckernetzteil` in die Steckdose. Kurz danach wird der Bildschirm aktiv. 
 * Der Zusammenbau ist abgeschlossen. Sie können nun mit [Software und Einstellungen](Software-und-Einstellungen) fortfahren.
 
 # Entfernen von **Korrostop4.0**
