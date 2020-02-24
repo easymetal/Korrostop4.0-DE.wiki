@@ -57,7 +57,7 @@ Um **Korrostop4.0** vom **E.KO IONISER** zu lösen, drücken Sie die beiden **EA
 * Beachten Sie alle Vorschriften und firmeninternen Regeln beim Umgang mit Wasser und Strom!
 * Wasser Anschlüsse müssen immer von Professionisten durchgeführt werden. 
 * Strom Anschlüsse müssen immer von Professionisten durchgeführt werden. 
-* Vor dem Betrieb sind alle Anschlüsse auf Dichtheit zu prüfen. Achten Sie besonders auf den Sitz der Dichtringe von `K3 - 1/2" Anschluss 1` und `K4 - 1/2" Anschluss 1`
+* Vor dem Betrieb sind alle Anschlüsse auf Dichtheit zu prüfen. Achten Sie besonders auf den Sitz der Dichtringe von `K3 - 1/2" Anschluss 1` und `K4 - 1/2" Anschluss 2`
 * Netzwerkverbindungen müssen von IT Fachpersonal durchgeführt werden um die Integrität des Netzwerks sicherzustellen.
 * Achten Sie darauf, dass das Messgerät immer trocken ist.
 * Die Steckdose für das `M2 - Steckernetzteil` muss so angebracht sein, dass bei einem Wasseraustritt kein Wasser mit der Steckdose in Berührung kommt.
@@ -69,6 +69,6 @@ Um **Korrostop4.0** vom **E.KO IONISER** zu lösen, drücken Sie die beiden **EA
 * Wenn Sie Störungen feststellen (z.B. Wasseraustritt, mechanische Defekte am Gehäuse oder anderen Komponenten) dürfen Sie **Korrostop4.0** in keinem Fall weiter betreiben.
 
 # Mögliche Fehler und Ursachen:
-* `K5 - Touch Bildschirm` bleibt schwarz: Prüfen Sie ob die `K7.1 - Betriebsanzeige` leuchtet. Wenn nicht, hat das Messgerät keinen Strom. Mögliche Ursachen: Die Steckdose führt keinen Strom (oder die Netzspannung entspricht nicht der Spezifikation) oder das `M2 - Steckernetzteil` ist defekt. Ist beides nicht der Fall, ist das Messgerät defekt und muss ausgetauscht werden. Eine weitere mögliche Ursache kann sein, dass das `M2 - Steckernetzteil` von 'M1 - Messgerät Korrostop4.0' nicht ordnungsgemäß eingesteckt wurde. Stecken Sie den Stecker vollständig in die 'Buchse'.
+* `K5 - Touch Bildschirm` bleibt schwarz: Prüfen Sie ob die `K9.1 - Betriebsanzeige` leuchtet. Wenn nicht, hat das Messgerät keinen Strom. Mögliche Ursachen: Die Steckdose führt keinen Strom (oder die Netzspannung entspricht nicht der Spezifikation) oder das `M2 - Steckernetzteil` ist defekt. Ist beides nicht der Fall, ist das Messgerät defekt und muss ausgetauscht werden. Eine weitere mögliche Ursache kann sein, dass das `M2 - Steckernetzteil` von 'M1 - Messgerät Korrostop4.0' nicht ordnungsgemäß eingesteckt wurde. Stecken Sie den Stecker vollständig in die 'Buchse'.
 * Wasseraustritt aus `K1 - Anschlussstutzen Wasser 1` oder `K2 - Anschlussstutzen Wasser 2`: die Dichtung sitzt nicht ordnungsgemäß oder fehlt. Die Verschraubung wurde nicht fest genug angezogen.
 * Wasseraustritt aus `K3 - 1/2" Anschluss 1` oder `K4 - 1/2" Anschluss 2`: die Dichtung sitzt nicht ordnungsgemäß oder fehlt. Die Verschraubung wurde nicht fest genug angezogen. Verschrauben sollten nicht mit einer Wasserpumpenzange festgezogen werden.
