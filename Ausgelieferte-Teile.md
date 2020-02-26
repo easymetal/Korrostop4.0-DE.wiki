@@ -1,6 +1,6 @@
 Im Standardlieferumfang sind 2 Koffer enthalten: _**Korrostop4.0** Measuring Kit_ und _**Connect4** Connection Kit_
 
-![Standardlieferumfang](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_plus_Koffer_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/K4-0_plus_Koffer_small.jpg)
 
 ### Korrostop4.0 Measuring Kit enthält: 
 ![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/Korrostop4-Measuring-Kit_small.jpg)
