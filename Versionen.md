@@ -31,13 +31,13 @@ Die Dokumentation hat nur eine Haupt- und eine Unterversionsnummer. Die aktuelle
 Erste ausgelieferte Version. Siehe auch [Alle Features](Alle-Features).     
 **Dauer**: Meist weniger als 3 Minuten - je nach Geschwindigkeit der Internetverbindung.
 
-[zurück](#alle-versionen)
+[zurück](#Versionen-Software)
 
 ---
 
 ## Details zu SYS412001
 Vorabversion für Dokus. Diese Version wurde nicht ausgeliefert.
 
-[zurück](#alle-versionen)
+[zurück](#Versionen-Software)
 
 ---
