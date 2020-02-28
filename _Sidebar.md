@@ -52,7 +52,7 @@
 1. [USB Serial](ANHANG-USB-Serial) _(in Arbeit)_
 1. [Zeitzonen](ANHANG-Zeitzonen)
 
-#### [Versionen](Versionen) _(in Arbeit)_
+#### [Versionen](Versionen)
 ---
 #### [IT Handbuch](IT-Handbuch) _(in Arbeit)_
 ---
