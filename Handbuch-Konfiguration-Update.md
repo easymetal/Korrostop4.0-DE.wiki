@@ -14,7 +14,7 @@ Die Software wird regelmäßig angepasst und erweitert. Um die letzten Fehlerbeh
 
 ## Wie erfahren Sie von einem neuen Update? 
 * Sie können dies über **Korrostop** selbst prüfen. 
-* Wenn neue Versionen existieren, weist ein Aufkleber beim Tauscheeines **E.KO IONISER** darauf hin. 
+* Wenn neue Versionen existieren, weist ein Aufkleber beim Tausche eines **E.KO IONISER** darauf hin. 
 * Auf der [**easymetal** Webseite](https://www.easymetal.com/) und auf [GitHub](https://github.com/easymetal/Korrostop4.0-DE/) unter [Versionen](Versionen).
 * Selbstverständlich ist ihr **Händler** über neue Updates informiert.
 
