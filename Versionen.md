@@ -39,14 +39,14 @@ Bei bisher veränderten Namen werden die nicht mehr erlaubten Buchstaben automat
     1. Datum und Zeit kann nur geändert werden, wenn kein SNTP Dienst läuft (also keine Zeitsynchronisation über das Internet).
     1. Ein Hardware Factory Reset wurde eingebaut. Durch 10 Sekunden langes Drücken von `K10.3 - Taster für Service Personal` wird die Konfiguration des Gerätes auf Auslieferungszustand zurückgesetzt, und neu gestartet.
     1. Im Setup Bildschirm können die Punkte 'Language', 'Restart', 'Internals' und 'Info Calibrate' auch ohne Login aufgerufen werden.
-    1. Die Konfiguration wurde verändert. WiFi wurde abgeschalten sofern 'KS40DEMO' als WiFi konfiguriert war. Die Console wird eingeschalten. 
+    1. Die Netzwerk Konfiguration wurde verändert. WiFi wurde abgeschalten sofern 'KS40DEMO' als WiFi konfiguriert war. Die Console wird eingeschalten. 
 1. **Technische Änderungen:**
     1. Das Management der Systemzeit (und Datum) wurde verbessert. Das Zusammenspiel der Echtzeituhr, Internet Zeitsynchronisation und der laufenden Zeit, sowie die Synchronisation der Zeitquellen, wurden geändert.
     1. SD Card Handling wurde verbessert. 
     1. LOG Format auf SD CARD wurde um die Infos PLC1, PL2 erweitert. Ebenso um den End Off Record Marker EOR.
     1. Speicher Leaks beim EVAl Befehl wurden behoben (wird z.B. bei HSP WEB Seiten und bei der PLC Steuerung verwendet). 
 1. **Sprachen:**
-    1. Der Login Screen und einige Konfigurationsbildschirme waren teilweise mit deutschsprachiger Benutzerführung. Dies wurde auf Englisch umgestellt.
+    1. Der Login Screen und einige Konfigurationsbildschirme waren teilweise mit deutschsprachiger Benutzerführung. Dies wurde generell auf Englisch umgestellt.
     1. Die 4 Hauptbildschirme stehen jetzt in Deutsch, Englisch Französisch und Italienisch zur Verfügung.
     1. Auslieferungssprache ist jetzt Englisch
 1. **WEB Seiten:**
