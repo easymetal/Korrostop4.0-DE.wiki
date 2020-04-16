@@ -42,16 +42,16 @@ Bei bisher veränderten Namen werden die nicht mehr erlaubten Buchstaben automat
 1.	Im Setup Bildschirm können die Punkte 'Language', 'Restart', 'Internals' und 'Info Calibrate' auch ohne Login aufgerufen werden.
 1.	Die Netzwerk Konfiguration wurde verändert. WiFi wurde abgeschalten sofern 'KS40DEMO' als WiFi konfiguriert war. Die Console wird eingeschalten.
 
-1. **Technische Änderungen:**
+2. **Technische Änderungen:**
 1.	Das Management der Systemzeit (und Datum) wurde verbessert. Das Zusammenspiel der Echtzeituhr, Internet Zeitsynchronisation und der laufenden Zeit, sowie die Synchronisation der Zeitquellen, wurden geändert.
 1.	SD Card Handling wurde verbessert (interne technsiche Änderungen).
 1.	LOG Format auf SD CARD wurde um die Infos PLC1, PL2 erweitert. Ebenso um den End Off Record Marker (EOR).
 1.	Speicher Leaks beim EVAL Befehl wurden behoben (wird z.B. bei HSP WEB Seiten und bei der PLC Steuerung verwendet).
-1. **Sprachen:**
+3. **Sprachen:**
 1.	Der Login Screen und einige Konfigurationsbildschirme waren teilweise mit deutschsprachiger Benutzerführung. Dies wurde generell auf Englisch umgestellt.
 1.	Die 4 Hauptbildschirme stehen jetzt in Deutsch, Englisch Französisch und Italienisch zur Verfügung.
 1.	Auslieferungssprache ist jetzt Englisch (Bei Bedarf können auch andere Sprachen voreingestellt werden).
-1. **WEB Seiten:**
+4. **WEB Seiten:**
 1.	Layout der WEB Seiten wurde an das interne Layout angepasst und um den ABOUT und START Screen erweitert.
 1.	Die 4 Hauptwebseiten wurden um die Visualisierung der PLC Ausgänge und um die E.KO IONISER Information je WEB Seite erweitert.
 1.	Die Flow Information wurde auf den WEB Seiten ergänzt, ebenso die Blink Information.
@@ -59,11 +59,11 @@ Bei bisher veränderten Namen werden die nicht mehr erlaubten Buchstaben automat
 1.	Benutzerdefinierte WEB Seiten (also selbst entworfene Seiten) können in die Navigation eingefügt und gehostet werden.
 1.	WebClip Icon für das iPhone ("apple-touch-icon.png") wird unterstützt. Ebenso ein Symbol oder Logo für den Browser ("favicon.ico").
 1.	Cross Site Verwendung der Restservices, Grafiken und HTML Seiten wurden per Response Header Access-Control-Allow-Origin: * ermöglicht (und die Header: Access-Control-Expose-Headers: *, KS40V: SYS412003 und KS40DIP:...). Dadurch können WEB Services, errechnete SVG Grafiken und HTML Seiten von anderen Seiten wiederverwendet werden. Da diese Seiten für den Intranet Betrieb vorgesehen sind, und auch keine Bedenken zum Copyright oder für die Sicherheit bestehen, wurde dies ermöglicht. Aufgrund der Hardware Architektur kann der Server über Cross Site Angriffe nicht gehackt oder verändert werden! Ein Sicherheitsrisiko stellt dieses Feature für Korrostop4.0 nicht dar.
-1. **REST Schnittstellen:**
+5. **REST Schnittstellen:**
 1.	Die SVG Grafiken für Balkendarstellung und History auf WEB Seiten wurden verbessert und erweitert. Diese Grafiken können für Dashboards konfigurierbar abgerufen werden.
 1.	SVG Grafiken stehen auch dann zur Verfügung, wenn der WEB Server nicht eingeschalten ist, aber der REST Server schon. Dies ist interessant für eine Automatisierung.
 1.	Die WEB Services (REST / JSON Schnittstelle) wurde überarbeitet und erweitert.
-1. **Console:**
+6. **Console:**
 1.	Die Console wurde um einen REST Befehl erweitert. Hier können (automatisierbar) REST Services und SVG Grafiken abgefragt werden (ohne über den WEB Server zu gehen).
 1.	Die Console wurde um einen CMD Befehl erweitert. Damit können einfache Batchdateien abgearbeitet werden.
 1.	Die Console wurde um einen NET Befehl erweitert. Damit können Netwerk spezifische Informationen abgefragt werden.
