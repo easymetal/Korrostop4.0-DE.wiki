@@ -2,8 +2,8 @@
 
 Version|Erscheinung|Kurzinformation|Von Version
 -|-|-|-
-SYS412003|24.04.2020|Update Version|SYS202002
-SYS412002|28.01.2020|Erste ausgelieferte Version|SYS202001
+SYS412003|24.04.2020|Update Version|SYS412002
+SYS412002|28.01.2020|Erste ausgelieferte Version|SYS412001
 SYS412001|23.12.2019|Initiale Version - wurde nicht ausgeliefert|\-\-\-
 
 # Versionen Dokumentation
@@ -27,7 +27,7 @@ Der Bildschirm wird in der Versionierung mit **HMI** abgekürzt (für **H**uman 
 Die Dokumentation hat nur eine Haupt- und eine Unterversionsnummer. Die aktuelle Version ist **1.0**. Wir behalten uns vor kleinere Änderungen wie Tippfehler oder Formulierungen zum leichterem Verständnis nicht zu versionieren, da **GitHub** selbst alle Änderungen transparent macht. 
 
 ---
-## Details zu SYS202003
+## Details zu SYS412003
 Folgende Probleme wurden gelöst:
 1. **Allgemein:**
     1. Start Probleme bei Netzwerk, WEB Server und SNTP Client wurden behoben. Bei einigen Geräten starteten die NET/WEB Dienste nicht. Die Startfunktion wurde überarbeitet.
