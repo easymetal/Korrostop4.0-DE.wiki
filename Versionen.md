@@ -2,6 +2,7 @@
 
 Version|Erscheinung|Kurzinformation|Von Version
 -|-|-|-
+SYS412005|29.06.2020|Hotfix|SYS412004
 SYS412004|02.06.2020|Hotfix|SYS412003
 SYS412003|24.04.2020|Update Version|SYS412002
 SYS412002|28.01.2020|Erste ausgelieferte Version|SYS412001
@@ -27,6 +28,13 @@ Der Bildschirm wird in der Versionierung mit **HMI** abgekürzt (für **H**uman 
 ### 4. Die Dokumentation
 Die Dokumentation hat nur eine Haupt- und eine Unterversionsnummer. Die aktuelle Version ist **1.0**. Wir behalten uns vor kleinere Änderungen wie Tippfehler oder Formulierungen zum leichterem Verständnis nicht zu versionieren, da **GitHub** selbst alle Änderungen transparent macht. 
 
+---
+
+## Details zu SYS412005
+Folgendes Problem wurde gelöst: Durchflusssensor wurde kalibriert.     
+**Dauer**: Wenige Minuten je nach Geschwindigkeit der Internetverbindung.
+
+[zurück](#Versionen-Software)
 
 ---
 
