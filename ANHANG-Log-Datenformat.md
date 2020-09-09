@@ -1,5 +1,3 @@
-> # Dieses Kapitel der Dokumentation ist in Arbeit. Das Feature steht jedoch vollständig zur Verfügung.
-
 Sofern in _**Korrostop4.0**_ eine passende, formatierte SD-Karte eingelegt ist, schreibt _**Korrostop4.0**_ regelmäßig die Messdaten auf die SD-Karte. Das Intervall ist einstellbar. Fehler werden ebenfalls protokolliert. Die Daten werden im CSV Format geschrieben.
 
 Hier der Aufbau der Protokolldatei.
