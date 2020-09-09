@@ -1,1 +1,1 @@
-> # Dieses Kapitel der Dokumentation ist in Arbeit.
+> # Dieses Kapitel der Dokumentation ist in Arbeit. Das Feature steht jedoch vollständig zur Verfügung.
