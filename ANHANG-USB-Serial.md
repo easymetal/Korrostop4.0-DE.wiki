@@ -1,4 +1,4 @@
-> # Dieses Kapitel ist noch in Arbeit.
+> # Dieses Kapitel der Dokumentation ist noch in Arbeit.
 
 _**Korrostop4.0**_ arbeitet mit einer virtuellen seriellen Schnittstelle. Das bedeutet, dass eine klassische serielle Schnittstelle über einen USB-Anschluss simuliert wird. 
 
