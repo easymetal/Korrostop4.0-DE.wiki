@@ -1,12 +1,43 @@
 > # Dieses Kapitel der Dokumentation ist in Arbeit. Das Feature steht jedoch vollständig zur Verfügung.
 
+# Overview
+
+Command|Parameter|Descrition
+-|-|-
+help | | Print the list of registered commands
+free | [-hcs] [-r integer] [-d integer] | print free memory
+run | [-m <expr/hsp>] [-f filename] |evaluate expressions
+rest| [-r integer] [-d integer] [-s string] [-e string] urlstring [urlstring]...|REST service call (press key to abort between calls)
+cmd| [-q] filename [filename]...| run batch file
+version| |  version information
+serialnumber| |  serialnumber (formated MAC address)
+prompt| [-csl] [STRING]|  change console prompt
+pwd| | print working drive
+dir|  [-b] [-s <name/len/date>] [<c:/s:>]|  Print the list of files
+del|  filename [filename]...|  Delete file
+copy|  [-n] filename filename|  Copy file
+ren|  filename filename|  Rename file
+dump|  filename [filename]... [-w int]|  Dump binary file in hex format
+type|  filename [filename]...|  Print one or more text files.
+cat|  [-c] [filename]...|  Concatenate files (or create file)
+tasks| |  Print list of tasks
+net| [-cwusk]|  network and components - status and infos
+cls| |  Clear console screen
+restart| |  Restart device
+datetime|  [-s YYY/MM/DD hh:mm:ss] |   Get or set date and time
+exit| Exit console
+update| [-cdi] [-s URL] [-p PATH] [-o number]|  check, download and/or install update for this device
+cfg|  [-s]|  manage configuration
+
+# Details
+
 ### `help`
 
 Print the list of registered commands
 
 ### `free` [-hcs] [-r integer] [-d integer]
 
-  free memory
+  print free memory
 
   -r, --repeat=integer  repeat the free call 'c' times (if 0 then endless)
 
