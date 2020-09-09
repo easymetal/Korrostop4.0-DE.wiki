@@ -46,7 +46,7 @@
     1. [Nummerische Eingabe](ANHANG-Nummerische-Eingabe)
     1. [Text Eingabe](ANHANG-Text-Eingabe)
 1. [SD-Karten](ANHANG-SD-Cards)
-1. [Log Datenformat](ANHANG-Log-Datenformat) _(in Arbeit)_
+1. [Log Datenformat](ANHANG-Log-Datenformat)
 1. [Sprachelemente](ANHANG-Sprachelemente) _(in Arbeit)_
 1. [USB Serial](ANHANG-USB-Serial)
 1. [Zeitzonen](ANHANG-Zeitzonen)
