@@ -36,7 +36,7 @@
 1. [Webserver](Handbuch-Webserver) _(in Arbeit)_
 1. [Restserver](Handbuch-Restserver) _(in Arbeit)_
 1. [Rechtesystem](Handbuch-Rechtesystem) _(in Arbeit)_
-1. [Konsole](Handbuch-Konsole) _(in Arbeit)_
+1. [Konsole](Handbuch-Konsole)
 1. [PLC Ansteuerung](Handbuch-PLC-Ansteuerung) _(in Arbeit)_
 1. [Prozessautomatisierung](Handbuch-Prozessautomatisierung) _(in Arbeit)_
 1. [Netzwerkanbindung](Handbuch-Netzwerkanbindung) _(in Arbeit)_
@@ -48,8 +48,7 @@
 1. [SD-Karten](ANHANG-SD-Cards)
 1. [Log Datenformat](ANHANG-Log-Datenformat) _(in Arbeit)_
 1. [Sprachelemente](ANHANG-Sprachelemente) _(in Arbeit)_
-1. [Konsolen Kommandos](ANHANG-Konsolen-Kommandos) _(in Arbeit)_
-1. [USB Serial](ANHANG-USB-Serial) _(in Arbeit)_
+1. [USB Serial](ANHANG-USB-Serial)
 1. [Zeitzonen](ANHANG-Zeitzonen)
 
 #### [Versionen](Versionen)
