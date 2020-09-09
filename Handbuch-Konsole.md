@@ -1,5 +1,3 @@
-> # Dieses Kapitel der Dokumentation ist in Arbeit. Das Feature steht jedoch vollständig zur Verfügung.
-
 # Overview
 
 _**Korrostop4.0**_ stellt eine Konsole zur Verfügung wie sie auch von anderen Betriebssystemen bekannt ist. Die Konsole kann über die „Virtuelle Serielle Schnittstelle“ über USB erreicht werden. Das Betriebssystem basiert auf FreeRTOS. Hilfe, die für andere Betriebssysteme erstellt wurde, sollten nicht herangezogen werden, auch dann nicht, wenn die Befehle gleichlautend sind. Die Konsole ist ein wichtiges Tool zur Problemlösung und zur Dateneinsicht. Nach dem Verbinden mit der Konsole kommt die Aufforderung zu Anmeldung. Die Anmeldedaten stehen im mitgelieferten Beiblatt.
