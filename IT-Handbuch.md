@@ -1,3 +1,3 @@
-> # Dieses Kapitel erscheint ca. Ende April 2020
+> # Dieses Kapitel der Dokumentation ist in Arbeit. 
 
 Im Netzwerk integrierte Geräte müssen verwaltet bzw. konfiguriert werden. Hier werden Informationen für IT Administratoren und Sicherheitsbeauftragte zur Verfügung gestellt. Aber auch Software Entwickler, die _**Korrostop4.0**_ integrieren, sowie alle im Bereich Automatisierung und Prozessoptimierung tätigen Personen sollten mit diesen Inhalten vertraut sein.
