@@ -5,7 +5,7 @@ _**Korrostop4.0**_ stellt eine Konsole zur Verfügung wie sie auch von anderen B
 
 Es gibt auch ein Dateisystem, jedoch ohne Unterverzeichnisse. Es gibt die Laufwerksbuchstaben `c` für das Systemlaufwerk und `s` für die SD-Karte.
 
-Mit `help `bekommen sie Hilfe zu den verfügbaren Befehlen und deren Parameter.
+Mit `help` bekommen sie Hilfe zu den verfügbaren Befehlen und deren Parameter.
 
 
 Command|Parameter|Descrition
