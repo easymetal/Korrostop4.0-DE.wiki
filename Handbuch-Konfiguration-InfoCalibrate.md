@@ -9,7 +9,7 @@ Dieser Bildschirm ist vor allem zur Verifizierung durch Supportpersonal entwicke
 * 5 - Mittelwert der letzten 5 Messungen zu Messdaten Leitwert Sensor 2
 * 6 - Durchfluss Messung (Durchfluss in Liter pro Minute und Gesamtmenge)
 * 7 - Temperatur Wasser und Chip (Elektronik). Die Chip Temperatur kann erheblich von der Realität abweichen (Augenmerk auf die Veränderung im zeitlichen Verlauf)
-* 8 - Zeigt an ob PCL Kanal 1 bzw Kanal 2 ein- oder ausgeschalten sind
+* 8 - Zeigt an ob PLC Kanal 1 bzw Kanal 2 ein- oder ausgeschalten sind
 * 9 - Produzierte Wasserqualität des _**E.KO IONISER**_ in Prozent
 * 10 - Letzter gemeldeter kritischer Fehler
 * 11 - Aktuelle Zeit und aus welcher Quelle die Messwerte Stammen (Sensoren / SD Card Ablaufdemo / Simulator)
