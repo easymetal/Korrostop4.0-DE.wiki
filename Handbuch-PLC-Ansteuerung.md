@@ -22,13 +22,30 @@ The following photo show the physical Connector:
 
 ![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_LED.jpg)
 
+**BOM:**
+* 2 x LED RED LOW POWER
+* 2 x Resistor 220 Ohm / 0.125W (Red, Red, Brown and Silver or Gold)
+* Some Wires
+
 ### Connect Low Power Relays
 
 ![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_LPR.jpg)
 
+**BOM:**
+* 2 x Diodes for removing reverse pulse
+* 2 x Relay 4.4 to 5V / <=20mA (Input)
+* Some Wires
+
 ### Connect Stronger Relay
 
 ![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_R.jpg)
+
+**BOM:**
+* 2 x Diodes for removing reverse pulse
+* 2 x Relay (user defined)
+* 2 x Resistor 560 Ohm / 0.125W (Green, Blue, Brown and Silver or Gold)
+* 2 x Transistro NPN (user defined)
+* Some Wires
 
 ### Connect Relay Moduls
 
