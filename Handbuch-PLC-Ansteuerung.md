@@ -97,7 +97,7 @@ But both alternatives are configured with the same [screen](https://github.com/e
 
 ## Expressions
 
-### Color Binding
+### Colour Binding
 
 **Basic example:**
 
@@ -107,14 +107,14 @@ For PLC2: `get("telemetry","condout_color")=RED`
 
 With the function `get` you can access internal values. It needs two parameters: The Domain and the key as string. Our Domain is “telemetry” and the key "condout_color". The Operator `=` is a Boolean operator and compares the internal constant `YELLOW` with the returned value of the function `get`. If this is `true`, the output will be triggered.
 
-**Possible parameter and operators:**
+**Possible constants, parameters and operators:**
 
 Telemetry Colour Parameters:
 
 * `condin_color` Conductance for incoming Water
 * `condout_color` Conductance for outgoing Water
-* `tempwater_color` Temparaturee of water
-* `korrostop_color` Percent usage of IONIZER
+* `tempwater_color` Temperature of water
+* `korrostop_color` Percent usage of IONISER
 * `flow_color` Water flow
 
 Operators:
@@ -128,9 +128,66 @@ Colour Constants:
 * `YELLOW` for Yellow Colour
 * `GREEN` for Green Colour
 * `COLORNONE` in very rare cases where no colour can be calculated
-### Telemetry Bonding
+
+### Telemetry Binding
 
 **Basic example:**
 
-**Possible functions and operators:**
+For PLC1: `get("telemetry","condout")<1 `
+
+For PLC2: `get("telemetry","condout")>5.2`
+
+ It looks very similar to the colour binding example but “_color” is missing and it the comparison is with a number. Also the equal operator has change.
+
+There is a very useful function for comparing values and avoid flickering: `Trigger`
+
+Syntax: `bool trigger(bool currentstate, number value, number minthreshold, number maxthreshold)`
+
+For further information see [this chapter](https://github.com/easymetal/Korrostop4.0-DE/wiki/ANHANG-Sprachelemente).
+
+
+**Possible parameters and operators:**
+
+Telemetry Parameters:
+
+* ` condin`  Conductance for incoming Water
+* ` condin_max_value`  Max Conductance for incoming Water
+* ` condin_min_value`  Min Conductance for incoming Water
+* ` condout`  Conductance for outgoing Water
+* ` condout_max_value`  Max Conductance for outgoing Water
+* ` condout_min_value`  Min Conductance for outgoing Water
+* ` flow_pertime`  Water flow per time
+* ` flow_volume`  Water flow total
+* ` korrostop`  Percent usage of IONISER
+* ` tempchip` Temperature of internal chip
+* ` tempwater` Temperature of water
+* ` counter`  Every Telemetry Package (single Measurement) has a number
+* ` ioniser`  Configured IONISER
+* ` source`  The Telemetry Source (measure   = 0, simulator = 1, sdcard    = 2)
+* ` now` Current Date Time
+* ` condin_min_time` Time when Min Conductance for incoming Water was reached
+* ` condin_max_time` Time when Max Conductance for incoming Water was reached
+* ` condout_min_time` Time when Min Conductance for outgoing Water was reached
+* ` condout_max_time` Time when Max Conductance for outgoing Water was reached
+* ` system_start_time`  
+* ` blink` True if the Display is blinking
+* ` plc1` Current Value of PLC Channel 1
+* ` plc2` Current Value of PLC Channel 2
+
+
+Operators:
+
+
+* `=` Equal
+* `!=` Not Equal
+* `<` Less than
+* `>` Greater than
+* `<=` Less than or Equal
+* `>=` Greater than  or Equal
+
+### Other Bindings
+
+Generally there can be used every function that evaluate to an Boolean Value. There are a lot of Functions, Constants and Language Constructs like `if then else endif` or user defined `variables`. 
+
+For further information see [this chapter](https://github.com/easymetal/Korrostop4.0-DE/wiki/ANHANG-Sprachelemente).
 
