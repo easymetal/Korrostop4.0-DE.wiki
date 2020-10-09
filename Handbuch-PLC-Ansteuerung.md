@@ -66,7 +66,7 @@ This is the schematic for our internal test and training board. There are some d
 
 ![ KS40_PLC_testhw.jpg](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_testhw.jpg)
 
-The total current for this schema is more than 100 mA (about 240 mA). This can *NOT* be used for production system. The reason is, that do not use the WiFi and LAN combined with this training board. In this scenario, we use less current internally.
+The total current for this schema is more than 100 mA (about 250 mA). This can *NOT* be used for production system. The reason is, that do not use the WiFi and LAN combined with this training board. In this scenario, we use less current internally.
 
 **BOM:**
 
@@ -101,12 +101,36 @@ But both alternatives are configured with the same [screen](https://github.com/e
 
 **Basic example:**
 
-**Possible functions and operators:**
+For PLC1: `get("telemetry","condout_color")=YELLOW`
 
+For PLC2: `get("telemetry","condout_color")=RED`
+
+With the function `get` you can access internal values. It needs two parameters: The Domain and the key as string. Our Domain is “telemetry” and the key "condout_color". The Operator `=` is a Boolean operator and compares the internal constant `YELLOW` with the returned value of the function `get`. If this is `true`, the output will be triggered.
+
+**Possible parameter and operators:**
+
+Telemetry Colour Parameters:
+
+* `condin_color` Conductance for incoming Water
+* `condout_color` Conductance for outgoing Water
+* `tempwater_color` Temparaturee of water
+* `korrostop_color` Percent usage of IONIZER
+* `flow_color` Water flow
+
+Operators:
+
+* `=` Equal
+* `!=` Not Equal
+
+Colour Constants:
+
+* `RED` for Red Colour 
+* `YELLOW` for Yellow Colour
+* `GREEN` for Green Colour
+* `COLORNONE` in very rare cases where no colour can be calculated
 ### Telemetry Bonding
 
 **Basic example:**
 
 **Possible functions and operators:**
-
 
