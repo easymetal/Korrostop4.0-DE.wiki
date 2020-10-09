@@ -12,17 +12,17 @@ This Capture describes, how you can Connect and Configure this feature.
 _**Korrostop4.0**_ have two potential free connections, that means four pins where you can connect your hardware.
 Every connection allows a maximum of 20 milli Ampere current and 70 Volts. There are also two pins, with that are connected to the internal Power Source. They supply 5.3V with a maximum of 100 mA current. These pins are not current protected. Her you see the Schematic of the internal circuit:
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_internal.JPG)
+![ KS40_internal.JPG](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_internal.JPG)
 
 The following photo show the physical Connector:
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_Connect.jpg)
+![ KS40_Connect.jpg](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_Connect.jpg)
 
 ### Connect LED 
 
 A small demo to show, how to connect LED to _**Korrostop4.0**_.
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_LED.jpg)
+![ KS40_PLC_LED.jpg](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_LED.jpg)
 
 **BOM:**
 * 2 x LED RED LOW POWER
@@ -31,39 +31,54 @@ A small demo to show, how to connect LED to _**Korrostop4.0**_.
 
 ### Connect Low Power Relays
 If you do not need strong Relay you see here how to work with Low Power Relays.
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_LPR.jpg)
+![ KS40_PLC_LPR.jpg](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_LPR.jpg)
 
 **BOM:**
 * 2 x Diodes for removing reverse pulse
 * 2 x Relay 4.4 to 5V / <=20mA (Input)
+* External power source
 * Some Wires
 
 ### Connect Stronger Relay
 
 For more power, you will find this example as useful.
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_R.jpg)
+![ KS40_PLC_R.jpg](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_R.jpg)
 
 **BOM:**
 * 2 x Diodes for removing reverse pulse
 * 2 x Relay (user defined)
-* 2 x Resistor 560 Ohm / 0.125W (Green, Blue, Brown and Silver or Gold)
-* 2 x Transistro NPN (user defined)
+* 2 x Resistor 560 Ohm / 0.125 W (Green, Blue, Brown and Silver or Gold)
+* 2 x Transistor NPN (user defined)
+* External power source
 * Some Wires
 
-### Connect Relay Moduls
+### Connect Relay Modules
 You also will find small modules called break out boards, that will to an excellent job for a small price.
 
 ![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_MOD.jpg)
 
 ### The easymetal internal training board
 
-This is the schematic for our internal test and training board. There are some diodes and relays for testing and training. It have the look of a tiny traffic light.
+This is the schematic for our internal test and training board. There are some diodes and relays for testing and training. It has the look of a tiny traffic light.
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_test.jpg)
+![ KS40_PLC_test.jpg](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_test.jpg)
 
-![Bild](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_testhw.jpg)
+![ KS40_PLC_testhw.jpg](https://raw.githubusercontent.com/easymetal/Korrostop4.0-DE/master/Images/KS40_PLC_testhw.jpg)
 
+The total current for this schema is more than 100 mA (about 240 mA). This can *NOT* be used for production system. The reason is, that do not use the WiFi and LAN combined with this training board. In this scenario, we use less current internally.
+
+**BOM:**
+
+* 2 x K1,K2: DIP-16_W7.62mm_Socket_LongPads	, G5V-2	
+* 2 x D1,D5: D_SMA, SS14	
+* 3 x D2,D6,D9: LED_0603, LED RED	
+* 2 x D3,D7: LED_D5.0mm, LED RED	
+* 2 x D4,D8: LED_D5.0mm, LED GREEN	
+* 1 x J1: XW4L-06A1-H1, Conn_01x06|XW4L-06A1-H1	
+* 2 x Q1,Q2: SOT-23, SS8050-G	
+* 9 x R1,R2,R3,R4,R5,R6,R7,R8,R9: R_0603, 560R/100mW	
+* 2 x J4,J5: Pin_Header_Straight_1x06_Pitch2.54mm, Conn_01x06	
 
 
 ## Configuration
@@ -78,7 +93,7 @@ Binding your external signal to the *Colour Schema* have the benefit, that you h
 
 If you bind your external signals to *Telemetry* you have more control to the behaviour. But it is a little bit more complex to configure it.
 
-But both alternatives are configured with the same [screen](https://github.com/easymetal/Korrostop4.0-DE/wiki/Handbuch-Konfiguration-PLC). Enter your expression for one or both channels. If the expression is too large for text box, your can split it in to parts. Internal they are connected to one string.
+But both alternatives are configured with the same [screen](https://github.com/easymetal/Korrostop4.0-DE/wiki/Handbuch-Konfiguration-PLC). Enter your expression for one or both channels. If the expression is too large for text box, you can split it in to parts. Internal they are connected to one string.
 
 ## Expressions
 
