@@ -36,6 +36,7 @@ Es gibt 2 Möglichkeiten:
 * SD Karte preparieren
   * SD Karte Partitionieren / Formatieren
   * Update aus Internet herunterladen, entpacken und auf die SD Karte kopieren
+* Das **Korrostop** darf während dem Update Vorgang nicht per USB mit anderen Geräten verbunden sein.
 * Installieren
 * Die Daten werden nach dem Update automatisch von der SD Karte gelöscht.  
 * System startet 2 mal neu
