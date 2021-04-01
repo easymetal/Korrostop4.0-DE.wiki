@@ -39,4 +39,4 @@ können nur nach erfolgreicher Anmeldung aufgerufen werden, wenn der angemeldet 
 Bei allen folgenden Schirmen ist eine Aktivierung nicht mehr erforderlich [siehe Dateneingabe](Handbuch-Dateneingabe)
 Beim Verlassen der folgenden Bildschirme werden Daten auf Validität geprüft. Es wird auf Fehler hingewiesen und Speichern, Verwerfen oder Abbruch abgefragt.
 
-> **Korrostop4.0** kann, so wie es ausgeliefert wurde, verwendet werden. Es wird jedoch nachdrücklich empfohlen immer auf die Aktuelle Versionn upzudaten. Alle anderen Einstellungen sind optional. Einige Einstellungen betreffen Ihre IT Abteilung. Bitte stimmen Sie sich mit Ihrer IT Abteilung ab.
+> **Korrostop4.0** kann, so wie es ausgeliefert wurde, verwendet werden. Es wird jedoch nachdrücklich empfohlen immer auf die Aktuelle Version upzudaten. Alle anderen Einstellungen sind optional. Einige Einstellungen betreffen Ihre IT Abteilung. Bitte stimmen Sie sich mit Ihrer IT Abteilung ab.
