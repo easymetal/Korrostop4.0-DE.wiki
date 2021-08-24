@@ -8,4 +8,4 @@ Hier _programmiert_ werden, wann die SPS (PLC) Ausgänge geschaltet werden.
 * 4 - Funktion Kanal 2: erste Zeile
 * 5 - Funktion Kanal 2: zweite Zeile (notwendig um längeren Text am Display darstellen und eingeben zu können)
 
-Näheres zu Funktionen, bzw. den Sprachkonstrukten finden Sie unter [PLC Ansteuerung](Handbuch-PLCAnsteuerung) und [Sprachelemente](ANHANG-Sprachelemente)
+Näheres zu Funktionen, bzw. den Sprachkonstrukten finden Sie unter [PLC Ansteuerung](Handbuch-PLC-Ansteuerung) und [Sprachelemente](ANHANG-Sprachelemente)
