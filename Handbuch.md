@@ -28,7 +28,7 @@ Das Handbuch stellt den Hauptteil der Dokumentation der Software dar. Speziell d
 1. [Restserver](Handbuch-Restserver)
 1. [Rechtesystem](Handbuch-Rechtesystem)
 1. [Konsole](Handbuch-Konsole)
-1. [PLC Ansteuerung](Handbuch-PLC Ansteuerung)
+1. [PLC Ansteuerung](Handbuch-PLC-Ansteuerung)
 1. [Prozessautomatisierung](Handbuch-Prozessautomatisierung)
 1. [Netzwerkanbindung](Handbuch-Netzwerkanbindung)
 
