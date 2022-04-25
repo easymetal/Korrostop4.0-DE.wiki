@@ -1,6 +1,6 @@
 # _**Korrostop4.0**_ deutschsprachige Wiki Seiten!
 
-## Was ist _**Korrostop4.0**_ Software SYS412005
+## Was ist _**Korrostop4.0**_ aktuelle Software SYS412005
 
 _**Korrostop4.0**_ ist ein zuverlässiges, präzises Messgerät zur Messung von Leitwert, Temperatur und Durchfluss von deionisiertem Wasser nach der Behandlung mit dem _**E.KO IONISER**_ System. [_**Korrostop4.0**_](https://www.easymetal.com/produkte/korrostop-40/korrostop-40.html) ist ausschließlich zum Einsatz mit der [_**E.KO IONISER**_](https://www.easymetal.com/produkte/eko-ioniser/anwendungsbereiche.html) Serie von [_**easymetal**_](https://www.easymetal.com/) zugelassen. Der Betrieb von _**Korrostop4.0**_ an anderen Deionisiersystemen ist nicht gestattet. Sollte _**Korrostop4.0**_ in Verbindung mit Fremdprodukten (Deionisiersysteme) widerrechtlich betrieben werden, fallen Lizenzgebühren als nachträglich zu verrechnende Kosten an, die nur in Verbindung mit dem _**E.KO IONISER 1501/1502/1503**_ abgedeckt sind.
 
