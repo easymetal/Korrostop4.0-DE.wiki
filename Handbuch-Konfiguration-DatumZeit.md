@@ -4,10 +4,10 @@ The same screen is used at startup and for configuration. Time and date cannot b
 
 ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgDateTime_small.jpg)
 
-1 - Previous screen
-2 - Time zone can be entered. See also Time zones
-3 - Quick time zone selection - see below
-4 - Date display format (sequence). For example, 30 January 2020 is displayed as follows:
+* 1 - Previous screen
+* 2 - Time zone can be entered. See also Time zones
+* 3 - Quick time zone selection - see below
+* 4 - Date display format (sequence). For example, 30 January 2020 is displayed as follows:
 DMY: 30.01.2020
 YMD: 2020.01.30
 MDY: 01.30.2020
