@@ -18,7 +18,7 @@ Beim Starten und bei der Konfiguration wird derselbe Bildschirm verwendet. Zeit 
 * 8 - Adressen von bis zu vier Internet-Servern
 * 9 - Aktuelles Datum oder Uhrzeit - nur relevant, wenn dieser Bildschirm automatisch nach dem Startbildschirm erscheint.
 
-> Bei Zeitzonen geht es nicht nur um den Zeitunterschied zu Greenwich, sondern auch die Umstellung auf die Sommerzeit und die Abschaffung der Sommerzeit.
+> Bei Zeitzonen geht es nicht nur um den Zeitunterschied zu Greenwich, sondern auch um die Umstellung von Sommer- auf Winterzeit.
 
 Mit der Schnellauswahl von 3 Zeitzonen gelangen Sie zur Auswahl der wichtigsten Zeitzonen:
 
