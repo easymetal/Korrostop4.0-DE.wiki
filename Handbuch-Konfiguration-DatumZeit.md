@@ -1,4 +1,4 @@
-Korrostop4.0 hat eine Echtzeituhr, die nicht von der Stromversorgung abhängig ist. Sie funktioniert bis zu einem Monat (je nach Lagerung und Betriebstemperatur). Wenn die Zeit "verloren" geht, wird sie beim Start angefordert, bevor die Datenbildschirme angezeigt werden (nach dem Startbildschirm). Die Zeitsynchronisation kann über das Internet konfiguriert werden. (Kompensation von kleinen Ungenauigkeiten der internen Uhr über lange Zeiträume)
+**Korrostop4.0** hat eine Echtzeituhr, die nicht von der Stromversorgung abhängig ist. Sie funktioniert bis zu einem Monat (je nach Lagerung und Betriebstemperatur). Wenn die Zeit "verloren" geht, wird sie beim Start angefordert, bevor die Datenbildschirme angezeigt werden (nach dem Startbildschirm). Die Zeitsynchronisation kann über das Internet konfiguriert werden. (Kompensation von kleinen Ungenauigkeiten der internen Uhr über lange Zeiträume)
 
 Beim Starten und bei der Konfiguration wird derselbe Bildschirm verwendet. Zeit und Datum können im Konfigurationsbildschirm nicht eingestellt werden.
 
