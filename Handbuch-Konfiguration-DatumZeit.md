@@ -17,7 +17,8 @@ Beim Starten und bei der Konfiguration wird derselbe Bildschirm verwendet. Zeit 
 * 7 - schalten Sie hier zwischen Stand-alone-Betrieb und Netzwerkbetrieb um. Für den Netzwerkbetrieb werden Internet-Zeitserver verwendet.
 * 8 - Adressen von bis zu vier Internet-Servern
 * 9 - Aktuelles Datum oder Uhrzeit - nur relevant, wenn dieser Bildschirm automatisch nach dem Startbildschirm erscheint.
-Time zones affect not only the time difference from Greenwich Mean Time but also the change to and from daylight savings time.
+
+> Die Zeitzonen beeinflussen nicht nur den Zeitunterschied zur Greenwich Mean Time, sondern auch die Umstellung auf die Sommerzeit und die Abschaffung der Sommerzeit.
 
 Mit der Schnellauswahl von 3 Zeitzonen gelangen Sie zur Auswahl der wichtigsten Zeitzonen:
 
