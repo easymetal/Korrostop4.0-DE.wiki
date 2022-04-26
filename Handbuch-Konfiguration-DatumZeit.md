@@ -14,19 +14,19 @@ Beim Starten und bei der Konfiguration wird derselbe Bildschirm verwendet. Zeit 
     * MDY: 01.30.2020
 * 5 - Zeitformat (AM/PM oder 24 h Format). Zum Beispiel: 1:30 pm or 23:30
 * 6 - Datumseinstellungen zum Beispiel: 30.01.2020 oder 30/01/2020
-* 7 - Switch between stand-alone operation and network operation here. Internet time servers are used for network operation.
-* 8 - Addresses of up to four internet time servers
-* 9 - Current date or time - only relevant if this screen appears automatically after the boot screen.
+* 7 - schalten Sie hier zwischen Stand-alone-Betrieb und Netzwerkbetrieb um. Für den Netzwerkbetrieb werden Internet-Zeitserver verwendet.
+* 8 - Adressen von bis zu vier Internet-Servern
+* 9 - Aktuelles Datum oder Uhrzeit - nur relevant, wenn dieser Bildschirm automatisch nach dem Startbildschirm erscheint.
 Time zones affect not only the time difference from Greenwich Mean Time but also the change to and from daylight savings time.
 
-3 - Quick time zone selection takes you to the selection of the most important time zones:
+3 - Zeitzonen-Schnellauswahl zeigt die Auswahl der wichtigsten Zeitzonen:
 
 ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgTimezoneSelect_small.jpg)
 
-1 - Previous screen without transferring data
-2 - Consecutive number
-3 - Time zone (as indication or listing of cities)
-4 - Scroll one page up the list
-5 - Select a time zone and return to the previous screen
-6 - Scroll one page down the list
-7 - Number of time zones in this list
+* 1 - Vorheriger Bildschirm ohne Datenübermittlung
+* 2 - Fortlaufende Nummer
+* 3 - Zeitzone (als Angabe oder Auflistung der Städte)
+* 4 - In der Liste eine Seite nach oben blättern
+* 5 - Auswahl einer Zeitzone und Rückkehr zum vorherigen Bildschirm
+* 6 - In der Liste eine Seite nach unten blättern
+* 7 - Anzahl der Zeitzonen in dieser Liste
