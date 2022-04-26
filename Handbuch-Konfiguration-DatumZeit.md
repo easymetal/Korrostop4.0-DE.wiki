@@ -5,15 +5,15 @@ Beim Starten und bei der Konfiguration wird derselbe Bildschirm verwendet. Zeit 
 
 ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgDateTime_small.jpg)
 
-* 1 - Previous screen
-* 2 - Time zone can be entered. See also Time zones
-* 3 - Quick time zone selection - see below
-* 4 - Date display format (sequence). For example, 30 January 2020 is displayed as follows:
+* 1 - Vorheriger Bildschirm
+* 2 - Zeitzone kann eingegeben werden. Siehe Zeitzonen
+* 3 - Schnellauswahl der Zeitzone - siehe unten
+* 4 - Format der Datumsanzeige (Reihenfolge). Der 30. Januar 2020 wird zum Beispiel wie folgt angezeigt:
     * DMY: 30.01.2020
     * YMD: 2020.01.30
     * MDY: 01.30.2020
-* 5 - Time format (AM/PM or 24 hour format). For example: 1:30 pm or 23:30
-* 6 - Date delimiter For example: 30.01.2020 or 30/01/2020
+* 5 - Zeitformat (AM/PM oder 24 h Format). Zum Beispiel: 1:30 pm or 23:30
+* 6 - Datumseinstellungen zum Beispiel: 30.01.2020 oder 30/01/2020
 * 7 - Switch between stand-alone operation and network operation here. Internet time servers are used for network operation.
 * 8 - Addresses of up to four internet time servers
 * 9 - Current date or time - only relevant if this screen appears automatically after the boot screen.
