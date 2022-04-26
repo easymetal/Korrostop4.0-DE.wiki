@@ -2,7 +2,6 @@ Korrostop4.0 hat eine Echtzeituhr, die nicht von der Stromversorgung abhängig i
 
 Beim Starten und bei der Konfiguration wird derselbe Bildschirm verwendet. Zeit und Datum können im Konfigurationsbildschirm nicht eingestellt werden.
 
-Übersetzt mit www.DeepL.com/Translator (kostenlose Version)
 
 ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgDateTime_small.jpg)
 
