@@ -19,7 +19,7 @@ Beim Starten und bei der Konfiguration wird derselbe Bildschirm verwendet. Zeit 
 * 9 - Aktuelles Datum oder Uhrzeit - nur relevant, wenn dieser Bildschirm automatisch nach dem Startbildschirm erscheint.
 Time zones affect not only the time difference from Greenwich Mean Time but also the change to and from daylight savings time.
 
-3 - Zeitzonen-Schnellauswahl zeigt die Auswahl der wichtigsten Zeitzonen:
+Mit der Schnellauswahl von 3 Zeitzonen gelangen Sie zur Auswahl der wichtigsten Zeitzonen:
 
 ![Picture](https://github.com/easymetal/Korrostop4.0-EN/blob/master/Images/pgTimezoneSelect_small.jpg)
 
