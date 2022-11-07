@@ -1,4 +1,4 @@
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgDigital_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%202%20-%20github.png)
 * 1 - Vorheriger Bildschirm
 * 2 - **Gerätename** (Initial basiert dieser auf der Seriennummer, kann jedoch jederzeit geändert werden)
 * 3 - Nächster Bildschirm
