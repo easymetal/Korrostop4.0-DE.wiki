@@ -1,6 +1,6 @@
 Einstellungen zur Anzeige und Benutzungsverhalten.
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgGUI_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2011%20-%20github.png)
 
 * 1 - Vorheriger Bildschirm: Zurück und Speichern
 * 2 - Startbildschirm: Bildschirm nach dem Bootvorgang
