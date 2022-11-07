@@ -2,7 +2,7 @@
 
 > Beim Starten und in der Konfiguration wird derselbe Bildschirm verwendet. Zeit und Datum können in der Konfiguration nicht angepasst werden.
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgDateTime_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%201%20-%20github.png)
 * 1 - Vorheriger Bildschirm
 * 2 - Zeitzone kann eingegeben werden. Siehe auch [Zeitzonen](ANHANG-Zeitzonen)
 * 3 - Zeitzone Schnellauswahl - siehe unten
