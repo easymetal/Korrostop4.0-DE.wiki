@@ -2,7 +2,7 @@ Bis zu 6 Benutzer  und  3 verschiedene Rollen (Admin, Setup und Console) können
 
 > Dieser Bildschirm ist nur für angemeldete Benutzer mit der Rolle Admin sichtbar.
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUser_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2016%20github.png)
 * 1 - Vorheriger Bildschirm
 * 2 - Benutzername: eindeutig und mindestens 4 Zeichen lang
 * 3 - Passwort: eindeutig und mindestens 4 Zeichen lang
