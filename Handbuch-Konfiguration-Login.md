@@ -2,7 +2,7 @@ Anmeldung am Gerät.
 
 > Einstellungen unter [Config](Handbuch-Config) sind meist nur nach Anmeldung mit einem Anwender mit der Rolle **Setup** möglich.
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgLogin_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2020%20-%20github.png)
 
 * 1 - Vorheriger Bildschirm (hier erfolgt keine Anmeldung)
 * 2 - Benutzername (Groß- / Kleinschreibung ist wichtig!)
