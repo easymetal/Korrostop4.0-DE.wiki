@@ -1,6 +1,6 @@
 Hier _programmiert_ werden, wann die SPS (PLC) Ausgänge geschaltet werden.
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgPLC_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2017%20-%20github.png)
 
 * 1 - Vorheriger Bildschirm
 * 2 - Funktion Kanal 1: erste Zeile
