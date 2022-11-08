@@ -45,7 +45,7 @@ Es gibt 2 Möglichkeiten:
 
 ## Ausgangssituation
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate0_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2010%20-%20github.png)
 * 1 - Vorheriger Bildschirm
 * 2 - Einstellung für einen firmenspezifischen Update Server und WEB Pfad. (Nur nach Abstimmung und Bereitstellung ihrer hausinternen IT)
 * 3 - Speichern der obigen Einstellungen
