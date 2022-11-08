@@ -45,7 +45,7 @@ Die Anbindung an das Netzwerk bietet folgende Vorteile:
 
 ### Über `* 8 - Automatisches Suchen aller erreichbaren WLANS` gelangen Sie zu folgendem Bildschirm:
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgWifiscan_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2014%20-%20github.png)
 * 1 - Vorheriger Bildschirm
 * 2 - Liste der gefundenen WLANS
     * 3 - Name 
