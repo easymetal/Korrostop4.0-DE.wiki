@@ -59,7 +59,7 @@ Die Anbindung an das Netzwerk bietet folgende Vorteile:
 
 ### Über `* 7 - Detail Konfiguration ACCESS POINT` gelangen Sie zu folgendem Bildschirm:
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgNetworkAP_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/network%20AP%20-%20github.png)
 * 1 - Vorheriger Bildschirm
 * 2 - Hostname (Erreichbarkeit dieses Geräts über den eigenen ACCESS POINT)
 * 3 - SSID (Name) Ihres WLANS
