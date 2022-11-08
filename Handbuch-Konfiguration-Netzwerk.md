@@ -33,7 +33,7 @@ Die Anbindung an das Netzwerk bietet folgende Vorteile:
 
 ### Über `* 5 - Detail Konfiguration WIFI` gelangen Sie zu folgendem Bildschirm:
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgNetworkWIFI_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/network%20wifi%20-%20github.png)
 * 1 - Vorheriger Bildschirm
 * 2 - Hostname (Erreichbarkeit dieses Geräts über die LAN Netzwerk Schnittstelle)
 * 3 - SSID (Name) Ihres WLANS
