@@ -78,7 +78,7 @@ Jetzt ist das System bereit zur Installation:
 
 Nach `3 - Installation starten` erscheint folgendes Bild (ähnlich dem Bootbildschirm, jedoch andere Informationen):
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate3_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2010%20-%20github.png)
 
 Im Anschluss folgt der reguläre Bootbildschirm. 
 ### Die Installation ist jetzt abgeschlossen!
