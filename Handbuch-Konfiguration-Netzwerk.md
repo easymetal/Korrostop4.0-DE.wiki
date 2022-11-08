@@ -7,7 +7,7 @@ Die Anbindung an das Netzwerk bietet folgende Vorteile:
 
 > Bedenken Sie bitte, dass Netzwerkkonfigurationen immer nur in Abstimmung mit Ihrem IT- oder Netzwerk- Administrator durchgeführt werden können.
 
-![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgNetwork_small.jpg)
+![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/page%2012%20-%20github.png)
 * 1 - Vorheriger Bildschirm
 * 2 - (De)aktivieren des kabelgebundenen Netzwerks (LAN)
 * 3 - Detail Konfiguration LAN
