@@ -72,8 +72,8 @@ Nach `4 - Starte Download
 Jetzt ist das System bereit zur Installation:
 
 ![Bild](https://github.com/easymetal/Korrostop4.0-DE/blob/master/Images/pgUpdate2_small.jpg)
-* 1 - Update auf SD Karte ist SYS202002
-* 2 - Update im Internet ist SYS202002
+* 1 - Update auf SD Karte ist SYS202005
+* 2 - Update im Internet ist SYS202005
 * 3 - Installation starten
 
 Nach `3 - Installation starten` erscheint folgendes Bild (ähnlich dem Bootbildschirm, jedoch andere Informationen):
