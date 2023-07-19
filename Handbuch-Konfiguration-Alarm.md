@@ -15,7 +15,8 @@ _**Korrostop4.0**_ stellt die Messwerte farblich dar. Die Schwellwerte für die 
 * 7 - Alle Schwellwerte für den Leitwert am Ausgang
 * 8 - Alle Schwellwerte für den _**E.KO IONISER**_ Wasserqualität
 * 9 - Alle Schwellwerte für die Wassertemperatur
-* 10 - Alle Schwellwerte für die Chiptemperatur - Temperatur der Elektronik - (_derzeit_ nicht in Verwendung)
-* 11 - Legt fest, ob bei invaliden Messdaten einzelne Elemente auf dem Datenbildschirmen blinken sollen. 
+* 10 - Alle Schwellwerte für den Flow
+* 11 - Alle Schwellwerte für die Chiptemperatur - Temperatur der Elektronik - (_derzeit_ nicht in Verwendung)
+* 12 - Legt fest, ob bei invaliden Messdaten einzelne Elemente auf dem Datenbildschirmen blinken sollen. 
 
 > Bei Auslieferung sind diese Werte für EDM-Maschinen optimiert. Die Werte können für andere Einsatzgebiete jederzeit angepasst werden.
