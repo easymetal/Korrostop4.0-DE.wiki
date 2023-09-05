@@ -35,3 +35,7 @@ Position	|Name	        |Data Type	|Units	        |Description
 *  `hh`: Stunde
 *  `mm`: Minute
 *  `ss`: Sekunde
+
+[LOG DATEN CONVERTIEREN mit MS ECXEL - de.pdf](https://github.com/easymetal/Korrostop4.0-DE/files/12523825/LOG.DATEN.CONVERTIEREN.mit.MS.ECXEL.-.de.pdf)
+
+
