@@ -1,5 +1,9 @@
 Sofern in _**Korrostop4.0**_ eine passende, formatierte SD-Karte eingelegt ist, schreibt _**Korrostop4.0**_ regelmäßig die Messdaten auf die SD-Karte. Das Intervall ist einstellbar. Fehler werden ebenfalls protokolliert. Die Daten werden im CSV Format geschrieben.
 
+Hier befindet sich eine Anleitung zum Konvertieren der LOG Daten mit MS Excel:
+
+[LOG DATEN CONVERTIEREN mit MS ECXEL - de.pdf](https://github.com/easymetal/Korrostop4.0-DE/files/12523825/LOG.DATEN.CONVERTIEREN.mit.MS.ECXEL.-.de.pdf)
+
 Hier der Aufbau der Protokolldatei.
 
 Position	|Name	        |Data Type	|Units	        |Description
@@ -36,6 +40,6 @@ Position	|Name	        |Data Type	|Units	        |Description
 *  `mm`: Minute
 *  `ss`: Sekunde
 
-[LOG DATEN CONVERTIEREN mit MS ECXEL - de.pdf](https://github.com/easymetal/Korrostop4.0-DE/files/12523825/LOG.DATEN.CONVERTIEREN.mit.MS.ECXEL.-.de.pdf)
+
 
 
