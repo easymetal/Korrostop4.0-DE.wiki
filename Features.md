@@ -7,7 +7,7 @@ Material|**ABS, Glasfaser verstärkt** _3)_
 Lagertemperatur|**5°C** bis **70°C**
 Betriebstemperatur|**5°C** bis **50°C**
 Luftfeuchtigkeit _4)_|**10%** bis **90%** relative Luftfeuchtigkeit
-Maximaler messbarer Durchfluss|**0 L/min** bis **25 L/min**
+Maximaler messbarer Durchfluss|**2 L/min** bis **40 L/min**
 Maximaler Wasserdruck|**6 bar** (_**ToDo easymetal**_)
 > 1. : Beachten Sie bitte, dass die limitierenden Faktoren nicht **Korrostop4.0** vorgibt sondern ihre EDM-Maschine und der **E.KO IONISER** bzw. deren Betriebsparameter!
 > 1. : ohne Anschlüsse
